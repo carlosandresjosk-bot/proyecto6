@@ -1,0 +1,21 @@
+/* Estilo del texto principal en la parte de arriba */
+body { 
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* Estilo del input y le boton */
+input, button {
+    padding: 5px;
+    margin: 10px;}
+
+ /*Estilo del mensaje final  */
+
+#resultado{
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 50px;
+  color: black;
+
+}
